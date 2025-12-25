@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ИС складского учета аптеки</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <h1>ИС складского учета аптеки</h1>
+  <nav>
+    <a href="index.html"><i class="fa-solid fa-house"></i> Главная</a>
+    <a href="catalog.html"><i class="fa-solid fa-warehouse"></i> Склад</a>
+    <a href="add.html"><i class="fa-solid fa-plus"></i> Приход</a>
+    <a href="writeoff.html"><i class="fa-solid fa-minus"></i> Списание</a>
+    <a href="report.html"><i class="fa-solid fa-file-lines"></i> Отчёт</a>
+    <a href="about.html"><i class="fa-solid fa-circle-info"></i> О системе</a>
+  </nav>
+</header>
+
+<main class="hero-section">
+  <div class="hero-card">
+    <h2>Добро пожаловать в систему складского учета</h2>
+    <p>
+      Автоматизация контроля поступлений, списаний, остатков
+      и отчетности медицинской аптеки.
+    </p>
+    <a href="catalog.html" class="btn-glow">
+      <i class="fa-solid fa-warehouse"></i> Перейти в каталог
+    </a>
+  </div>
+</main>
+<section class="dashboard">
+  <div class="dash-card">
+    <i class="fa-solid fa-pills"></i>
+    <h3>Лекарств</h3>
+    <span id="totalMeds">0</span>
+  </div>
+  
+  <div class="dash-card">
+    <i class="fa-solid fa-arrow-down"></i>
+    <h3>Приход</h3>
+    <span id="totalAdd">0</span>
+  </div>
+  
+  <div class="dash-card">
+    <i class="fa-solid fa-arrow-up"></i>
+    <h3>Списание</h3>
+    <span id="totalWriteoff">0</span>
+  </div>
+  
+</section>
+
+
+<footer>
+  <p>Курсовая работа | HTML • CSS • JavaScript</p>
+  <div class="social-icons">
+    <i class="fa-brands fa-facebook" style="color:#2e7d32;"></i>
+    <i class="fa-brands fa-twitter" style="color:#2e7d32;"></i>
+    <i class="fa-brands fa-instagram" style="color:#2e7d32;"></i>
+  </div>
+</footer>
+
+<script src="js/db.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

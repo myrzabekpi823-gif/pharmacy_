@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Приход лекарств</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+  <h1>Приход лекарственных средств</h1>
+  <nav>
+    <a href="index.html"><i class="fa-solid fa-house"></i> Главная</a>
+    <a href="catalog.html"><i class="fa-solid fa-warehouse"></i> Склад</a>
+    <a href="add.html"><i class="fa-solid fa-plus"></i> Приход</a>
+    <a href="writeoff.html"><i class="fa-solid fa-minus"></i> Списание</a>
+    <a href="report.html"><i class="fa-solid fa-file-lines"></i> Отчёт</a>
+    <a href="about.html"><i class="fa-solid fa-circle-info"></i> О системе</a> 
+  </nav>
+</header>
+
+<main>
+  <h2>Добавить лекарство</h2>
+
+  <form id="addForm">
+    <input type="text" id="name" placeholder="Название лекарства" required>
+    <input type="number" id="qty" placeholder="Количество" required>
+    <input type="text" id="supplier" placeholder="Поставщик" required>
+    <button type="submit">Добавить</button>
+  </form>
+  
+  <script src="js/db.js"></script>
+  <script src="js/add.js"></script>
+
+</body>
+</html>

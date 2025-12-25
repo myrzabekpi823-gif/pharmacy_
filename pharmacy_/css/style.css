@@ -1,0 +1,720 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    background: #f1f4f7;
+    color: #333;
+  }
+  
+  /* ===== HEADER ===== */
+  header {
+    background: linear-gradient(90deg, #2e8b57, #43a047); /* плавный градиент */
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* лёгкая тень */
+  }
+  
+  header h1 {
+    margin: 0 0 15px 0;
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  
+  /* ===== NAVIGATION ===== */
+  nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+  }
+  
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    background: #3cb371; /* светло-зелёный */
+    color: white;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  
+  nav a:hover {
+    background: #2e7d32; /* основной зелёный при hover */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+  
+  /* ===== MAIN ===== */
+  main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+  }
+  
+  main h2 {
+    font-size: 2rem;
+    color: #2e7d32;
+    margin-bottom: 20px;
+  }
+  
+  main p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+  
+  /* ===== FOOTER ===== */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #2e8b57; /* совпадает с header */
+    color: white;
+    margin-top: 50px;
+    font-weight: 500;
+  }
+  
+  /* ===== FORMS ===== */
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 20px auto;
+  }
+  
+  form input, form select, form button {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  form button {
+    background: #3cb371;
+    color: white;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  form button:hover {
+    background: #2e7d32;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+  /* === Общие стили === */
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    background: #f1f4f7;
+    color: #333;
+  }
+  
+  /* === HEADER === */
+  header {
+    background: linear-gradient(90deg, #2e7d32, #43a047);
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(46,125,50,0.3);
+  }
+  
+  header h1 {
+    margin: 0 0 15px 0;
+    font-size: 28px;
+    font-weight: 700;
+    text-shadow: 0 0 5px rgba(255,255,255,0.3);
+  }
+  
+  /* === NAVIGATION === */
+  nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 22px;
+    border-radius: 25px;
+    background: #3cb371;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(46,125,50,0.4);
+  }
+  
+  nav a:hover {
+    background: #2e7d32;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(46,125,50,0.6);
+  }
+  
+  /* === MAIN === */
+  main {
+    padding: 50px 20px;
+    text-align: center;
+  }
+  
+  main h2 {
+    font-size: 32px;
+    color: #2e7d32;
+    margin-bottom: 25px;
+    text-shadow: 0 0 8px #2e7d32;
+  }
+  
+  main p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #1a3d1a;
+  }
+  
+  /* === BUTTONS === */
+  button {
+    background: linear-gradient(90deg, #2e7d32, #43a047);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(46,125,50,0.3);
+    transition: all 0.3s ease;
+  }
+  
+  button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(46,125,50,0.6);
+  }
+  
+  /* === INPUTS & SELECTS === */
+  input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+  }
+  
+  input:focus, select:focus {
+    outline: none;
+    border-color: #2e7d32;
+    box-shadow: 0 0 8px rgba(46,125,50,0.5);
+  }
+  
+  /* === FORMS === */
+  form {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(46,125,50,0.2);
+  }
+  
+  /* === FOOTER === */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #e8f5e9;
+    color: #555;
+    font-weight: 500;
+    box-shadow: 0 -4px 12px rgba(46,125,50,0.2);
+    margin-top: 50px;
+  }
+  
+  /* === TABLES === */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(46,125,50,0.15);
+  }
+  
+  th, td {
+    padding: 12px;
+    text-align: center;
+  }
+  
+  th {
+    background: #e8f5e9;
+    color: #2e7d32;
+    font-weight: 600;
+  }
+  
+  tr:nth-child(even) {
+    background: #f9fbfc;
+  }
+  
+  tr:hover {
+    background: #eef6f0;
+    transition: background 0.2s;
+  }
+  /* === NAV BUTTONS === */
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 22px;
+    border-radius: 25px;
+    background: #3cb371;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 12px rgba(60,179,113,0.4);
+  }
+  
+  nav a:hover {
+    background: #2e7d32;
+    color: #e6ffe6;
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px #3cb371, 0 0 25px #2e7d32;
+  }
+  
+  /* === BUTTONS === */
+  button {
+    background: linear-gradient(90deg, #2e7d32, #43a047);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(46,125,50,0.4);
+    transition: all 0.4s ease;
+  }
+  
+  button:hover {
+    background: #2e7d32;
+    color: #e6ffe6;
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px #3cb371, 0 0 25px #2e7d32, 0 0 35px rgba(60,179,113,0.5);
+  }
+  
+  /* === FORM BUTTON === */
+  form button {
+    width: 100%;
+    font-size: 16px;
+  }
+  
+  /* === Плавные переходы для всех интерактивных элементов === */
+  input, select, textarea {
+    transition: all 0.3s ease;
+  }
+  
+  input:focus, select:focus, textarea:focus {
+    border-color: #2e7d32;
+    box-shadow: 0 0 10px #3cb371;
+  }
+  /* === HERO SECTION === */
+  .hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+  }
+  
+  .hero-card {
+    background: #0e2f1b;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 650px;
+    text-align: center;
+    border: 2px solid #2e7d32;
+    box-shadow:
+      0 0 25px rgba(46,125,50,0.6),
+      inset 0 0 15px rgba(46,125,50,0.4);
+    animation: fadeUp 0.6s ease;
+  }
+  
+  .hero-card h2 {
+    color: #9dffb0;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #2e7d32;
+  }
+  
+  .hero-card p {
+    color: #e6ffe6;
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+  .btn-glow {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 30px;
+    border: 2px solid #2e7d32;
+    color: #2e7d32;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.4s;
+    box-shadow: 0 0 10px rgba(46,125,50,0.5);
+  }
+  
+  .btn-glow:hover {
+    color: #e6ffe6;
+    background: #2e7d32;
+    box-shadow:
+      0 0 15px #3cb371,
+      0 0 30px rgba(60,179,113,0.6);
+    transform: translateY(-2px);
+  }
+  /* === DASHBOARD === */
+  .dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-top: 50px;
+  }
+  
+  .dash-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(46,125,50,0.25);
+    transition: 0.3s;
+  }
+  
+  .dash-card i {
+    font-size: 32px;
+    color: #2e7d32;
+    margin-bottom: 10px;
+  }
+  
+  .dash-card span {
+    display: block;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1b5e20;
+  }
+  
+  .dash-card:hover {
+    transform: translateY(-5px);
+  }
+  /* ===== ОБЩИЙ СТИЛЬ КНОПОК ===== */
+button,
+.btn-glow,
+nav a {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1b5e20, #43a047);
+  color: #eaffea;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow:
+    0 4px 15px rgba(46,125,50,0.4);
+}
+
+/* ===== СВЕТЯЩИЙСЯ СЛОЙ ===== */
+button::before,
+.btn-glow::before,
+nav a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(144,255,174,0.7),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* ===== НАВЕДЕНИЕ ===== */
+button:hover,
+.btn-glow:hover,
+nav a:hover {
+  transform: translateY(-3px) scale(1.03);
+  color: #ffffff;
+  box-shadow:
+    0 0 15px #43a047,
+    0 0 30px rgba(67,160,71,0.8),
+    0 0 50px rgba(67,160,71,0.6);
+}
+
+/* ===== СИЯНИЕ ПРИ HOVER ===== */
+button:hover::before,
+.btn-glow:hover::before,
+nav a:hover::before {
+  opacity: 1;
+}
+
+/* ===== НАЖАТИЕ ===== */
+button:active,
+.btn-glow:active,
+nav a:active {
+  transform: scale(0.96);
+  box-shadow:
+    0 0 10px rgba(67,160,71,0.5);
+}
+/* ===== ABOUT PAGE ===== */
+main {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(46,125,50,0.25);
+    animation: fadeUp 0.6s ease;
+  }
+  
+  /* Заголовки */
+  main h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+    margin-top: 30px;
+    font-size: 26px;
+    border-left: 5px solid #43a047;
+    padding-left: 12px;
+  }
+  
+  /* Текст */
+  main p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+  }
+  
+  /* Список функций */
+  main ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+  }
+  
+  main ul li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+    margin-bottom: 12px;
+    background: #f1f8f4;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(46,125,50,0.15);
+    transition: 0.3s;
+    font-size: 16px;
+  }
+  
+  main ul li i {
+    color: #2e7d32;
+    font-size: 20px;
+    min-width: 24px;
+  }
+  
+  main ul li:hover {
+    transform: translateX(6px);
+    box-shadow: 0 6px 18px rgba(46,125,50,0.3);
+  }
+  
+  /* Контакты */
+  main p i {
+    color: #2e7d32;
+    margin-right: 6px;
+  }
+  
+  /* Анимация */
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+/* ===== ABOUT CENTER STYLE ===== */
+main {
+    max-width: 780px;
+    margin: 60px auto;
+    padding: 45px 50px;
+    background: #ffffff;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(46,125,50,0.25);
+  }
+  
+  /* Заголовки */
+  main h2 {
+    color: #1b5e20;
+    font-size: 26px;
+    margin: 35px 0 15px;
+    position: relative;
+  }
+  
+  /* Зеленая линия под заголовком */
+  main h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(90deg, #2e7d32, #43a047);
+    margin: 12px auto 0;
+    border-radius: 5px;
+  }
+  
+  /* Текст */
+  .about-text {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  /* Список */
+  .about-list {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+  }
+  
+  .about-list li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #f3fbf6;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(46,125,50,0.15);
+    transition: 0.3s;
+    font-size: 16px;
+  }
+  
+  .about-list li i {
+    color: #2e7d32;
+    font-size: 18px;
+  }
+  
+  .about-list li:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 20px rgba(46,125,50,0.3);
+  }
+  
+  /* Контакты */
+  .contacts p {
+    font-size: 16px;
+    margin: 8px 0;
+  }
+  
+  .contacts i {
+    color: #2e7d32;
+    margin-right: 6px;
+  }
+/* ===== ФИНАЛЬНАЯ ЦВЕТОВАЯ КОРРЕКЦИЯ ===== */
+:root {
+    --primary: #1f5f5b;      /* спокойный тёмный */
+    --accent:  #4fa3a5;      /* мягкий акцент */
+    --bg:       #f2f5f6;     /* фон */
+    --card:     #ffffff;
+    --text:     #2e2e2e;
+  }
+  
+  /* Фон */
+  body {
+    background: var(--bg);
+    color: var(--text);
+  }
+  
+  /* Header */
+  header {
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  
+  /* Навигация */
+  nav a {
+    background: var(--primary);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  }
+  
+  nav a:hover {
+    background: var(--accent);
+    box-shadow: 0 6px 18px rgba(79,163,165,0.6);
+  }
+  
+  /* Основная карточка (About, Main) */
+  main {
+    background: var(--card);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+  
+  /* Заголовки */
+  main h2 {
+    color: var(--primary);
+    text-shadow: none;
+  }
+  
+  main h2::after {
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+  }
+  
+  /* Списки */
+  .about-list li,
+  main ul li {
+    background: #eef4f4;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  }
+  
+  .about-list li i,
+  main ul li i {
+    color: var(--primary);
+  }
+  
+  /* Кнопки */
+  button,
+  .btn-glow {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+  }
+  
+  button:hover,
+  .btn-glow:hover {
+    box-shadow: 0 6px 22px rgba(79,163,165,0.7);
+  }
+    /* Фон страницы */
+body {
+    background: #e3e7e7; /* мягкий светло-серый фон */
+}
+
+/* Рамки / блоки (main, формы, списки) */
+main,
+form,
+.about-list li,
+main ul li,
+table {
+    background: #f9fbfb; /* слегка сероватый, почти белый */
+    border-radius: 12px;
+}
+     

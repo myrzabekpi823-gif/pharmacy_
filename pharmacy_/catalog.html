@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Склад лекарств</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+  <h1>Склад лекарственных средств</h1>
+  <nav>
+    <a href="index.html"><i class="fa-solid fa-house"></i> Главная</a>
+    <a href="catalog.html"><i class="fa-solid fa-warehouse"></i> Склад</a>
+    <a href="add.html"><i class="fa-solid fa-plus"></i> Приход</a>
+    <a href="writeoff.html"><i class="fa-solid fa-minus"></i> Списание</a>
+    <a href="report.html"><i class="fa-solid fa-file-lines"></i> Отчёт</a>
+    <a href="about.html"><i class="fa-solid fa-circle-info"></i> О системе</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Остатки на складе</h2>
+
+  <input type="text" id="search" placeholder="Поиск по названию">
+
+  <table>
+    <thead>
+      <tr>
+        <th>Название</th>
+        <th>Количество</th>
+        <th>Поставщик</th>
+        <th>Дата</th>
+        <th>Действие</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+<script src="js/db.js" defer></script>
+<script src="js/catalog.js" defer></script>
+
+</body>
+</html>
+
